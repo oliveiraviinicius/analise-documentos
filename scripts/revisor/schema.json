@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "veredito": { "type": "string", "enum": ["OK", "ATENCAO", "PROBLEMA"] },
+    "resumo":   { "type": "string" },
+    "achados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "severidade": { "type": "string", "enum": ["alta", "media", "baixa"] },
+          "arquivo":    { "type": "string" },
+          "descricao":  { "type": "string" },
+          "sugestao":   { "type": "string" }
+        },
+        "required": ["severidade", "arquivo", "descricao", "sugestao"]
+      }
+    }
+  },
+  "required": ["veredito", "resumo", "achados"]
+}
