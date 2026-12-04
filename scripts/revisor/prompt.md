@@ -15,3 +15,4 @@ Regras:
 - Em "arquivo", use o caminho exatamente como aparece no diff.
 - Seja específico e curto: o que está errado e como corrigir.
 - Veredito: "OK" sem problemas relevantes; "ATENCAO" quando há achados de severidade média ou baixa; "PROBLEMA" quando há qualquer achado de severidade alta.
+- Sempre escreva um resumo de 1 a 2 frases dizendo o que o commit faz, mesmo quando o veredito for "OK".
